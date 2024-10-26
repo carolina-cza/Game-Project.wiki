@@ -29,6 +29,8 @@ Install tailwindcss:
 npm install -D tailwindcss
 npx tailwindcss init
 
+More and further information: `https://tailwindcss.com/docs/installation`
+
 ***
 Install npm in frontend folder for vue project:npm install 
 ***
