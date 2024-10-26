@@ -1,0 +1,30 @@
+TicTacToe (Project Folder)
+├── frontend
+│ ├── node_modules
+│ ├── public
+│ ├── src
+│ │ ├── assets
+│ │ ├── components
+│ │ │ ├── HeaderComponent.vue
+│ │ │ ├── TheWelcomeComponent.vue
+│ │ ├── router
+│ │ │ └── index.js
+│ │ ├── views
+│ │ │ ├── TheWelcomeView.vue
+│ │ │ └── TicTacToeView.vue
+│ │ ├── App.vue
+│ │ ├── style.css
+│ │ └── main.js
+│ ├── index.html
+│ ├── jsconfig.json
+│ ├── package-lock.json
+│ ├── package.json
+│ ├── README.md
+│ ├── tailwind.config.js
+│ └── vite.config.js
+├── backend
+│ ├── node_modules
+│ ├── database.sqlite
+│ ├── package.json
+│ ├── server.js
+│ └── test.http
